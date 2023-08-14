@@ -8,7 +8,7 @@ In 2023 Q3, ByteIR will focus on PyTorch 2.0 supports, highlighting transparent 
 
 ## Compiler
 - [ ] Enhance Linalg optimizations, including elementwise fusion, and tile-and-fuse, highlighting supporting multiple attention variants
-- [x] Enhance CAT backend (AI Template) experience 
+- [x] Enhance CAT backend (AI Template) experience, such compilation/autotuning speed and configuration. 
 - [ ] Enhance GPU backend optimizations, including elementwise, broadcast, reduction, and their combination 
 
 ## Cross-repo
