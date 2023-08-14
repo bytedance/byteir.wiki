@@ -1,4 +1,4 @@
-ByteIR will focus on PyTorch 2.0 supports, highlighting transparent optimizations for GPUs, and shift to more community-driven development.
+In 2023 Q3, ByteIR will focus on PyTorch 2.0 supports, highlighting transparent optimizations for GPUs, and shift to more community-driven development.
 
 # Highlight features
 ## Frontend/Torch
