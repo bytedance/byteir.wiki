@@ -8,7 +8,8 @@ ByteIR will focus on PyTorch 2.0 supports, highlighting transparent optimization
 
 ## Compiler
 - [ ] Enhance Linalg optimizations, including elementwise fusion, and tile-and-fuse, highlighting supporting multiple attention variants
-- [ ] Enhance GPU backend optimizations
+- [x] Enhance CAT backend (AI Template) experience 
+- [ ] Enhance GPU backend optimizations, including elementwise, broadcast, reduction, and their combination 
 
 ## Cross-repo
 - [ ] ByteIR x ByteMLPerf initiate
