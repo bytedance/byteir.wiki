@@ -7,7 +7,7 @@ ByteIR will focus on PyTorch 2.0 supports, highlighting transparent optimization
 - [ ] PyTorch 2.0 training demos, highlighting LLMs  
 
 ## Compiler
-- [ ] Enhance Linalg optimization 
+- [ ] Enhance Linalg optimizations, including elementwise fusion, and tile-and-fuse, highlighting supporting multiple attention variants
 - [ ] Enhance GPU backend optimizations
 
 ## Cross-repo
