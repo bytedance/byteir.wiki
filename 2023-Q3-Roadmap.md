@@ -12,6 +12,7 @@ ByteIR will focus on PyTorch 2.0 supports, highlighting transparent optimization
 - [ ] Enhance GPU backend optimizations, including elementwise, broadcast, reduction, and their combination 
 
 ## Cross-repo
-- [ ] ByteIR x ByteMLPerf initiate
+- [ ] ByteIR x [ByteMLPerf](https://github.com/bytedance/ByteMLPerf) initiate 
+
 
  
