@@ -1,4 +1,4 @@
-In 2023 Q3, ByteIR will focus on PyTorch 2.0 supports, highlighting transparent optimizations for GPUs, and shift to more community-driven development.
+In 2023 H2, ByteIR will focus on PyTorch 2.0 supports, highlighting transparent optimizations for GPUs, and shift to more community-driven development.
 
 # Highlight features
 ## Frontend/Torch
@@ -12,7 +12,7 @@ In 2023 Q3, ByteIR will focus on PyTorch 2.0 supports, highlighting transparent 
 - [x] Enhance GPU backend optimizations, including elementwise, broadcast, reduction, and their combination 
 
 ## Cross-repo
-- [ ] ByteIR x [ByteMLPerf](https://github.com/bytedance/ByteMLPerf) initiate 
+- [x] ByteIR x [ByteMLPerf](https://github.com/bytedance/ByteMLPerf) initiate 
 
 
  
